@@ -1,49 +1,61 @@
-<div align="center">
+<h1 align="center" style="color: #E05A88;">Hi there, I'm Priyanshu</h1>
+<h2 align="center" style="color: #D6C7B2;">Open Source contributor • Full-Stack Dev • DSA in Java • Exploring Cybersecurity</h2>
 
-# Priyanshu 🐈‍⬛
+<!-- Typing SVG -->
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=E05A88&center=true&vCenter=true&width=435&lines=Building+full-stack+web+apps;Solving+DSA+in+Java;Exploring+systems+%26+security" alt="Typing SVG" />
+</p>
 
-### Open-source contributor · Web developer · Security learner
+<!-- Tech Stack Badges -->
+<p align="center">
+  <img src="https://img.shields.io/badge/-Java-3D2630?style=flat-square&logo=openjdk&logoColor=E05A88" alt="Java"/>
+  <img src="https://img.shields.io/badge/-C-D6C7B2?style=flat-square&logo=c&logoColor=1E1B1E" alt="C"/>
+  <img src="https://img.shields.io/badge/-Python-3D2630?style=flat-square&logo=python&logoColor=E05A88" alt="Python"/>
+  <img src="https://img.shields.io/badge/-JavaScript-D6C7B2?style=flat-square&logo=javascript&logoColor=1E1B1E" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/-React-3D2630?style=flat-square&logo=react&logoColor=E05A88" alt="React"/>
+  <img src="https://img.shields.io/badge/-Tailwind_CSS-D6C7B2?style=flat-square&logo=tailwind-css&logoColor=1E1B1E" alt="Tailwind CSS"/>
+  <img src="https://img.shields.io/badge/-Firebase-3D2630?style=flat-square&logo=firebase&logoColor=E05A88" alt="Firebase"/>
+  <img src="https://img.shields.io/badge/-Appwrite-D6C7B2?style=flat-square&logo=appwrite&logoColor=1E1B1E" alt="Appwrite"/>
+  <img src="https://img.shields.io/badge/-Vercel-3D2630?style=flat-square&logo=vercel&logoColor=E05A88" alt="Vercel"/>
+  <img src="https://img.shields.io/badge/-Git-D6C7B2?style=flat-square&logo=git&logoColor=1E1B1E" alt="Git"/>
+  <img src="https://img.shields.io/badge/-Linux-3D2630?style=flat-square&logo=linux&logoColor=E05A88" alt="Linux"/>
+</p>
 
-**OWASP OpenCRE contributor** · Building practical tools and web experiences
+<!-- 🏆 GitHub Achievements -->
+<h3 align="center" style="color: #E05A88;">GitHub Achievements</h3>
+<p align="center">
+  <!-- Pull Shark (Original Blue) -->
+  <img src="https://github.githubassets.com/assets/pull-shark-default-498c279a747d.png" width="95" height="95" style="border-radius: 50%;" alt="Pull Shark Blue" />
+  &nbsp;&nbsp;
+  <!-- Pull Shark (Bronze Tier) -->
+  <img src="https://github.githubassets.com/assets/pull-shark-bronze-a37accb528d1.png" width="95" height="95" style="border-radius: 50%;" alt="Pull Shark Bronze" />
+  &nbsp;&nbsp;
+  <!-- Quickdraw -->
+  <img src="https://github.githubassets.com/assets/quickdraw-default-39c6aec8ff89.png" width="95" height="95" style="border-radius: 50%;" alt="Quickdraw" />
+  &nbsp;&nbsp;
+  <!-- YOLO -->
+  <img src="https://github.githubassets.com/assets/yolo-default-be0bbff04951.png" width="95" height="95" style="border-radius: 50%;" alt="YOLO" />
+</p>
 
-[![GitHub](https://img.shields.io/badge/GitHub-1E1B1E?style=for-the-badge&logo=github&logoColor=D6C7B2)](https://github.com/DEMOCODE675)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-3D2630?style=for-the-badge&logo=linkedin&logoColor=E05A88)](https://www.linkedin.com/in/priyanshu-baudh-510a3737b)
+<!-- 🔥 Streak Stats -->
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=DEMOCODE675&background=1E1B1E&ring=E05A88&fire=E05A88&currStreakLabel=D6C7B2&stroke=3D2630&currStreakNum=F5EBE6&sideNums=F5EBE6&sideLabels=D6C7B2&dates=9C8E85" alt="Streak Stats" />
+</p>
 
-</div>
+<!-- Social Links -->
+<p align="center">
+  <a href="https://github.com/DEMOCODE675" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-1E1B1E?style=for-the-badge&logo=github&logoColor=D6C7B2" alt="GitHub"/>
+  </a>
+  <a href="https://www.linkedin.com/in/priyanshu-baudh-510a3737b" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-3D2630?style=for-the-badge&logo=linkedin&logoColor=E05A88" alt="LinkedIn"/>
+  </a>
+  <a href="https://leetcode.com" target="_blank">
+    <img src="https://img.shields.io/badge/LeetCode-D6C7B2?style=for-the-badge&logo=leetcode&logoColor=1E1B1E" alt="LeetCode"/>
+  </a>
+</p>
 
----
-
-## About
-
-I contribute to open source and build web projects that solve practical problems. I'm interested in application security and systems, and currently practicing **Java and data structures & algorithms**.
-
-## Selected work
-
-- **[Autonomous-SOC](https://github.com/DEMOCODE675/Autonomous-SOC)** — An autonomous security operations center.
-- **[HeritageLens](https://github.com/DEMOCODE675/HeritageLens)** — A travel companion for finding cultural landmarks and local places.
-- **[CloneCode](https://github.com/DEMOCODE675/CloneCode)** — A Python CLI that clones repositories, detects their stack, and runs setup checks.
-- **[COCO_CODE](https://github.com/DEMOCODE675/COCO_CODE)** — A Python CLI for generating web projects without hardcoding a framework.
-
-## Toolbox
-
-**Languages**  
-![Java](https://img.shields.io/badge/Java-1E1B1E?style=flat-square&logo=openjdk&logoColor=E05A88)
-![C](https://img.shields.io/badge/C-3D2630?style=flat-square&logo=c&logoColor=D6C7B2)
-![Python](https://img.shields.io/badge/Python-1E1B1E?style=flat-square&logo=python&logoColor=E05A88)
-![JavaScript](https://img.shields.io/badge/JavaScript-3D2630?style=flat-square&logo=javascript&logoColor=D6C7B2)
-
-**Web & platforms**  
-![React](https://img.shields.io/badge/React-1E1B1E?style=flat-square&logo=react&logoColor=E05A88)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-3D2630?style=flat-square&logo=tailwindcss&logoColor=D6C7B2)
-![Firebase](https://img.shields.io/badge/Firebase-1E1B1E?style=flat-square&logo=firebase&logoColor=E05A88)
-![Appwrite](https://img.shields.io/badge/Appwrite-3D2630?style=flat-square&logo=appwrite&logoColor=D6C7B2)
-![Git](https://img.shields.io/badge/Git-1E1B1E?style=flat-square&logo=git&logoColor=E05A88)
-![Linux](https://img.shields.io/badge/Linux-3D2630?style=flat-square&logo=linux&logoColor=D6C7B2)
-
----
-
-<div align="center">
-
-*Thanks for visiting — explore my repositories or connect with me.*
-
-</div>
+<!-- Profile Views -->
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=DEMOCODE675&style=flat-square&color=E05A88" alt="profile views"/>
+</p>
