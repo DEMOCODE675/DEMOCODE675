@@ -1,61 +1,60 @@
-<h1 align="center" style="color: #E05A88;">Hi there, I'm Priyanshu</h1>
-<h2 align="center" style="color: #D6C7B2;">Open Source contributor • Full-Stack Dev • DSA in Java • Exploring Cybersecurity</h2>
+<div align="center">
 
-<!-- Typing SVG -->
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=E05A88&center=true&vCenter=true&width=435&lines=Building+full-stack+web+apps;Solving+DSA+in+Java;Exploring+systems+%26+security" alt="Typing SVG" />
-</p>
+# Hi, I'm Priyanshu 👋
 
-<!-- Tech Stack Badges -->
-<p align="center">
-  <img src="https://img.shields.io/badge/-Java-3D2630?style=flat-square&logo=openjdk&logoColor=E05A88" alt="Java"/>
-  <img src="https://img.shields.io/badge/-C-D6C7B2?style=flat-square&logo=c&logoColor=1E1B1E" alt="C"/>
-  <img src="https://img.shields.io/badge/-Python-3D2630?style=flat-square&logo=python&logoColor=E05A88" alt="Python"/>
-  <img src="https://img.shields.io/badge/-JavaScript-D6C7B2?style=flat-square&logo=javascript&logoColor=1E1B1E" alt="JavaScript"/>
-  <img src="https://img.shields.io/badge/-React-3D2630?style=flat-square&logo=react&logoColor=E05A88" alt="React"/>
-  <img src="https://img.shields.io/badge/-Tailwind_CSS-D6C7B2?style=flat-square&logo=tailwind-css&logoColor=1E1B1E" alt="Tailwind CSS"/>
-  <img src="https://img.shields.io/badge/-Firebase-3D2630?style=flat-square&logo=firebase&logoColor=E05A88" alt="Firebase"/>
-  <img src="https://img.shields.io/badge/-Appwrite-D6C7B2?style=flat-square&logo=appwrite&logoColor=1E1B1E" alt="Appwrite"/>
-  <img src="https://img.shields.io/badge/-Vercel-3D2630?style=flat-square&logo=vercel&logoColor=E05A88" alt="Vercel"/>
-  <img src="https://img.shields.io/badge/-Git-D6C7B2?style=flat-square&logo=git&logoColor=1E1B1E" alt="Git"/>
-  <img src="https://img.shields.io/badge/-Linux-3D2630?style=flat-square&logo=linux&logoColor=E05A88" alt="Linux"/>
-</p>
+### Open-source contributor · Full-stack developer · Java & DSA learner
 
-<!-- 🏆 GitHub Achievements -->
-<h3 align="center" style="color: #E05A88;">GitHub Achievements</h3>
-<p align="center">
-  <!-- Pull Shark (Original Blue) -->
-  <img src="https://github.githubassets.com/assets/pull-shark-default-498c279a747d.png" width="95" height="95" style="border-radius: 50%;" alt="Pull Shark Blue" />
-  &nbsp;&nbsp;
-  <!-- Pull Shark (Bronze Tier) -->
-  <img src="https://github.githubassets.com/assets/pull-shark-bronze-a37accb528d1.png" width="95" height="95" style="border-radius: 50%;" alt="Pull Shark Bronze" />
-  &nbsp;&nbsp;
-  <!-- Quickdraw -->
-  <img src="https://github.githubassets.com/assets/quickdraw-default-39c6aec8ff89.png" width="95" height="95" style="border-radius: 50%;" alt="Quickdraw" />
-  &nbsp;&nbsp;
-  <!-- YOLO -->
-  <img src="https://github.githubassets.com/assets/yolo-default-be0bbff04951.png" width="95" height="95" style="border-radius: 50%;" alt="YOLO" />
-</p>
+Building useful web experiences, sharpening problem-solving skills, and exploring systems and security.
 
-<!-- 🔥 Streak Stats -->
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=DEMOCODE675&background=1E1B1E&ring=E05A88&fire=E05A88&currStreakLabel=D6C7B2&stroke=3D2630&currStreakNum=F5EBE6&sideNums=F5EBE6&sideLabels=D6C7B2&dates=9C8E85" alt="Streak Stats" />
-</p>
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=E05A88&center=true&vCenter=true&width=520&lines=Building+full-stack+web+apps;Solving+DSA+in+Java;Exploring+systems+%26+security)](https://git.io/typing-svg)
 
-<!-- Social Links -->
-<p align="center">
-  <a href="https://github.com/DEMOCODE675" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-1E1B1E?style=for-the-badge&logo=github&logoColor=D6C7B2" alt="GitHub"/>
-  </a>
-  <a href="https://www.linkedin.com/in/priyanshu-baudh-510a3737b" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-3D2630?style=for-the-badge&logo=linkedin&logoColor=E05A88" alt="LinkedIn"/>
-  </a>
-  <a href="https://leetcode.com" target="_blank">
-    <img src="https://img.shields.io/badge/LeetCode-D6C7B2?style=for-the-badge&logo=leetcode&logoColor=1E1B1E" alt="LeetCode"/>
-  </a>
-</p>
+[![GitHub](https://img.shields.io/badge/GitHub-1E1B1E?style=for-the-badge&logo=github&logoColor=D6C7B2)](https://github.com/DEMOCODE675)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-3D2630?style=for-the-badge&logo=linkedin&logoColor=E05A88)](https://www.linkedin.com/in/priyanshu-baudh-510a3737b)
 
-<!-- Profile Views -->
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=DEMOCODE675&style=flat-square&color=E05A88" alt="profile views"/>
-</p>
+</div>
+
+---
+
+## About me
+
+- 🌱 Practicing data structures and algorithms in **Java**
+- 🛠️ Building with modern web technologies and backend services
+- 🔍 Exploring **systems** and **cybersecurity**
+- 🤝 Interested in open-source collaboration and learning by building
+
+## Tech I work with
+
+**Languages**  
+![Java](https://img.shields.io/badge/Java-3D2630?style=flat-square&logo=openjdk&logoColor=E05A88)
+![C](https://img.shields.io/badge/C-D6C7B2?style=flat-square&logo=c&logoColor=1E1B1E)
+![Python](https://img.shields.io/badge/Python-3D2630?style=flat-square&logo=python&logoColor=E05A88)
+![JavaScript](https://img.shields.io/badge/JavaScript-D6C7B2?style=flat-square&logo=javascript&logoColor=1E1B1E)
+
+**Web, tools & platforms**  
+![React](https://img.shields.io/badge/React-3D2630?style=flat-square&logo=react&logoColor=E05A88)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-D6C7B2?style=flat-square&logo=tailwindcss&logoColor=1E1B1E)
+![Firebase](https://img.shields.io/badge/Firebase-3D2630?style=flat-square&logo=firebase&logoColor=E05A88)
+![Appwrite](https://img.shields.io/badge/Appwrite-D6C7B2?style=flat-square&logo=appwrite&logoColor=1E1B1E)
+![Vercel](https://img.shields.io/badge/Vercel-3D2630?style=flat-square&logo=vercel&logoColor=E05A88)
+![Git](https://img.shields.io/badge/Git-D6C7B2?style=flat-square&logo=git&logoColor=1E1B1E)
+![Linux](https://img.shields.io/badge/Linux-3D2630?style=flat-square&logo=linux&logoColor=E05A88)
+
+## GitHub activity
+
+<div align="center">
+
+[![GitHub stats](https://github-readme-stats.vercel.app/api?username=DEMOCODE675&show_icons=true&hide_border=true&bg_color=1E1B1E&title_color=E05A88&text_color=D6C7B2&icon_color=E05A88)](https://github.com/DEMOCODE675)
+
+[![GitHub streak](https://github-readme-streak-stats.herokuapp.com/?user=DEMOCODE675&hide_border=true&background=1E1B1E&ring=E05A88&fire=E05A88&currStreakLabel=D6C7B2&stroke=3D2630&currStreakNum=F5EBE6&sideNums=F5EBE6&sideLabels=D6C7B2&dates=9C8E85)](https://github.com/DEMOCODE675)
+
+</div>
+
+---
+
+<div align="center">
+
+*Thanks for stopping by — feel free to connect or explore what I'm building.*
+
+![Profile views](https://komarev.com/ghpvc/?username=DEMOCODE675&style=flat-square&color=E05A88&label=PROFILE+VIEWS)
+
+</div>
